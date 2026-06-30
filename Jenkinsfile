@@ -32,7 +32,7 @@ pipeline {
  }
  }
  post {
- success { echo 'Ahmed AL-Naghi Pipeline completed successfully!' }
+ success { echo 'Ahmed AL-Naghi--> Pipeline completed successfully!' }
  failure { echo 'Pipeline FAILED. Check logs above.' }
  }
 }
